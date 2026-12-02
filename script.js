@@ -3,9 +3,7 @@
    Anything left empty is hidden automatically (no dead links).
    ========================================================== */
 const CONFIG = {
-    testflightUrl: '',  // e.g. 'https://testflight.apple.com/join/XXXXXXXX'
-    chessRating:  '',   // e.g. '1650'
-    chessProfile: '',   // e.g. 'https://www.chess.com/member/yourname'
+    testflightUrl: 'https://testflight.apple.com/join/p6re8Ept',
     linkedin:     '',   // e.g. 'https://www.linkedin.com/in/yourname'
 };
 
@@ -65,6 +63,7 @@ const termLines = [
     ['cmd', 'cat profile.txt'],
     ['kv',  'role     ', 'student · iOS developer'],
     ['kv',  'building ', 'YoNotes → TestFlight beta'],
+    ['kv',  'built    ', 'smoke wind tunnel'],
     ['kv',  'karate   ', 'black belt (shodan) · 12+ yrs'],
     ['kv',  'typing   ', '150+ wpm'],
     ['kv',  'cube     ', '3×3 in 20–25s'],
@@ -157,3 +156,15 @@ document.querySelectorAll('.zoom').forEach(btn => {
     });
 });
 lightbox.addEventListener('click', e => { if (e.target === lightbox) lightbox.close(); });
+
+/* ---------- YouTube (loads only when clicked) ---------- */
+document.querySelectorAll('.video-facade').forEach(btn => {
+    btn.addEventListener('click', () => {
+        const iframe = document.createElement('iframe');
+        iframe.src = `https://www.youtube-nocookie.com/embed/${btn.dataset.yt}?autoplay=1&rel=0`;
+        iframe.title = btn.getAttribute('aria-label').replace('Play video: ', '');
+        iframe.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen';
+        iframe.allowFullscreen = true;
+        btn.replaceWith(iframe);
+    });
+});

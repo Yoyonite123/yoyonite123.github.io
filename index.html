@@ -25,7 +25,9 @@
         <nav aria-label="Sections">
             <ul class="nav-links" id="navLinks">
                 <li><a href="#about">About</a></li>
+                <li><a href="#aerospace">Aerospace</a></li>
                 <li><a href="#work">Work</a></li>
+                <li><a href="#games">Games</a></li>
                 <li><a href="#discipline">Discipline</a></li>
                 <li><a href="#mind">Mind</a></li>
                 <li><a href="#contact" class="nav-cta">Contact</a></li>
@@ -52,7 +54,7 @@
                 <p class="hero-lede">
                     I'm Yousuf, a student developer building <strong>YoNotes</strong>, an iOS notes app now
                     in beta on TestFlight. I'm also a karate black belt, and I tend to turn everything into a puzzle,
-                    from chess positions to Rubik's cubes.
+                    from code to Rubik's cubes.
                 </p>
                 <div class="hero-actions">
                     <a href="#work" class="btn btn-solid">See my work <span aria-hidden="true">↓</span></a>
@@ -115,15 +117,15 @@
                     </p>
                     <p>
                         Away from the screen, I've spent more than twelve years on the karate mat, where I learned
-                        to keep my composure under pressure and keep working toward goals that take years. Chess and
-                        speedcubing give me the same thing in a different form. I break the problem down, think several
-                        steps ahead, and execute precisely. That is the mindset I want to bring to aerospace.
+                        to keep my composure under pressure and keep working toward goals that take years. Speedcubing
+                        gives me the same thing in a different form. I break the problem down, work through it
+                        systematically, and execute precisely. That is the mindset I want to bring to aerospace.
                     </p>
 
                     <div class="stack">
                         <h3 class="stack-title">Toolkit</h3>
                         <ul class="chips">
-                            <li>Swift</li><li>SwiftUI</li><li>Core Data</li><li>Python</li>
+                            <li>Swift</li><li>SwiftUI</li><li>Core Data</li><li>Unity</li><li>C#</li><li>Python</li><li>ESP32</li><li>3D printing</li>
                             <li>Git / GitHub</li><li>Xcode</li><li>Terminal</li>
                         </ul>
                     </div>
@@ -132,11 +134,56 @@
         </div>
     </section>
 
+    <!-- ─────────── AEROSPACE ─────────── -->
+    <section class="section" id="aerospace">
+        <div class="wrap">
+            <header class="sec-head reveal">
+                <span class="sec-num">02</span>
+                <h2 class="sec-title">Aerospace</h2>
+                <p class="sec-kicker">Hands-on aerodynamics</p>
+            </header>
+
+            <article class="aero reveal">
+                <div class="video">
+                    <button class="video-facade" id="windTunnelVideo" data-yt="UjOL6u3Xlko" aria-label="Play video: Smoke Wind Tunnel">
+                        <img src="images/wind-tunnel.jpg" alt="3D-printed green wing inside the smoke wind tunnel's clear test section" loading="lazy" width="960" height="540">
+                        <span class="play" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg>
+                        </span>
+                        <span class="g-label">▶ Watch it run</span>
+                    </button>
+                </div>
+
+                <div class="aero-copy">
+                    <p class="tag">Featured · My own idea</p>
+                    <h3 class="case-title">Smoke Wind Tunnel</h3>
+                    <p>
+                        I came up with the idea and built a smoke wind tunnel so I could see aerodynamics
+                        instead of only reading about it. An exhaust at the far end pulls smoke through
+                        the tunnel, which makes the airflow visible.
+                    </p>
+                    <p>
+                        In the test section is a 3D-printed wing that an ESP32 microcontroller rotates.
+                        I can change its angle of attack and watch how the smoke flows around it as it turns.
+                    </p>
+                    <dl class="specs">
+                        <div><dt>Airflow</dt><dd>Smoke, pulled through by an exhaust</dd></div>
+                        <div><dt>Wing</dt><dd>3D-printed</dd></div>
+                        <div><dt>Control</dt><dd>ESP32 rotates the wing</dd></div>
+                        <div><dt>Origin</dt><dd>My own idea</dd></div>
+                    </dl>
+                    <p class="transfer"><span>Explores</span> Flow visualisation and angle of attack</p>
+                    <a class="mini-link" href="https://youtu.be/UjOL6u3Xlko" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
     <!-- ─────────── WORK ─────────── -->
     <section class="section" id="work">
         <div class="wrap">
             <header class="sec-head reveal">
-                <span class="sec-num">02</span>
+                <span class="sec-num">03</span>
                 <h2 class="sec-title">Work</h2>
             </header>
 
@@ -151,8 +198,7 @@
                         </div>
                     </div>
                     <div class="case-links">
-                        <a class="btn btn-solid" data-config="testflightUrl" href="#" target="_blank" rel="noopener">Try the beta on TestFlight ↗</a>
-                        <a class="btn btn-line" href="https://github.com/yoyonote123" target="_blank" rel="noopener">GitHub ↗</a>
+                        <a class="btn btn-solid" data-config="testflightUrl" href="https://testflight.apple.com/join/p6re8Ept" target="_blank" rel="noopener">Try the beta on TestFlight ↗</a>
                     </div>
                 </div>
 
@@ -184,12 +230,12 @@
                 </ul>
             </article>
 
-            <a class="gh-card reveal" href="https://github.com/yoyonote123" target="_blank" rel="noopener">
+            <a class="gh-card reveal" href="https://github.com/Yoyonite123" target="_blank" rel="noopener">
                 <div class="gh-left">
                     <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
                     <div>
                         <p class="tag">Open source &amp; version control</p>
-                        <p class="gh-handle">github.com/yoyonote123</p>
+                        <p class="gh-handle">github.com/Yoyonite123</p>
                         <p class="gh-note">Source, commit history, and documentation for my projects.</p>
                     </div>
                 </div>
@@ -199,11 +245,83 @@
         </div>
     </section>
 
+    <!-- ─────────── GAMES ─────────── -->
+    <section class="section" id="games">
+        <div class="wrap">
+            <header class="sec-head reveal">
+                <span class="sec-num">04</span>
+                <h2 class="sec-title">Games</h2>
+                <p class="sec-kicker">A grade 7 hobby · Unity · itch.io · 8 published projects</p>
+            </header>
+
+            <div class="games-intro reveal">
+                <p class="lead">Back in grade 7, I learned to code by making games.</p>
+                <div>
+                    <p>
+                        It was my main hobby at the time. I taught myself Unity and C# and published eight small games on itch.io under the name
+                        <strong>DynamiteSalt776</strong>. They include platformers, a local-multiplayer chase game,
+                        a game-jam entry, and a bundle of mini-apps. Most of them are rough, and I said so in the descriptions.
+                        But every one of them taught me something new, and I finished and released all of them.
+                    </p>
+                    <p>
+                        Making things jump, fall and collide in a game engine was my first experience of putting
+                        physics into code. That is the part of engineering I keep coming back to.
+                    </p>
+                </div>
+            </div>
+
+            <div class="games-grid">
+                <a class="game reveal" href="https://dynamitesalt776.itch.io/hunt-run" target="_blank" rel="noopener">
+                    <div class="game-thumb"><img src="images/games/hunt-and-run.png" alt="Hunt &amp; Run! title screen" loading="lazy" width="347" height="195"></div>
+                    <div class="game-body">
+                        <p class="tag">Platformer · Multiplayer</p>
+                        <h3>Hunt &amp; Run!</h3>
+                        <p>A local-multiplayer chase game. One player hunts and the other tries to get away.</p>
+                    </div>
+                </a>
+                <a class="game reveal" href="https://dynamitesalt776.itch.io/ai-friend-or-foe" target="_blank" rel="noopener">
+                    <div class="game-thumb pixel" style="--tint:#16231b"><img src="images/games/ai-friend-or-foe.png" alt="Pixel-art character from AI – Friend or Foe?" loading="lazy" width="347" height="347"></div>
+                    <div class="game-body">
+                        <p class="tag">Game jam · Wowie Jam 4.0</p>
+                        <h3>AI – Friend or Foe?</h3>
+                        <p>My entry for Wowie Jam 4.0, built against a hard deadline. Good practice at shipping on a clock.</p>
+                    </div>
+                </a>
+                <a class="game reveal" href="https://dynamitesalt776.itch.io/strategized-death" target="_blank" rel="noopener">
+                    <div class="game-thumb pixel" style="--tint:#e9e6df"><img src="images/games/strategized-death.png" alt="Pixel-art character from Strategized Death" loading="lazy" width="347" height="347"></div>
+                    <div class="game-body">
+                        <p class="tag">Puzzle platformer</p>
+                        <h3>Strategized Death</h3>
+                        <p>A puzzle platformer built around one idea: die strategically.</p>
+                    </div>
+                </a>
+                <a class="game reveal" href="https://dynamitesalt776.itch.io/applications" target="_blank" rel="noopener">
+                    <div class="game-thumb"><img src="images/games/applications.png" alt="Applications main menu with Decision Manager, Click Counter, Notes and Game" loading="lazy" width="347" height="195"></div>
+                    <div class="game-body">
+                        <p class="tag">Utility · 4 mini-apps</p>
+                        <h3>Applications</h3>
+                        <p>A decision manager, a click counter, a mini game, and my first-ever notes app, years before YoNotes.</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="games-more reveal">
+                <p><span>Also on itch.io</span>
+                    <a href="https://dynamitesalt776.itch.io/math" target="_blank" rel="noopener">Math :)</a>, a school project you can play in the browser ·
+                    <a href="https://dynamitesalt776.itch.io/endless-escape" target="_blank" rel="noopener">Endless-Escape!</a> ·
+                    <a href="https://dynamitesalt776.itch.io/mystery-football" target="_blank" rel="noopener">Mystery Football?</a> ·
+                    <a href="https://dynamitesalt776.itch.io/milk-drinker" target="_blank" rel="noopener">Milk Drinker!</a>
+                </p>
+                <a class="btn btn-line" href="https://dynamitesalt776.itch.io" target="_blank" rel="noopener">All games on itch.io ↗</a>
+            </div>
+        </div>
+    </section>
+
     <!-- ─────────── DISCIPLINE ─────────── -->
     <section class="section" id="discipline">
         <div class="wrap">
             <header class="sec-head reveal">
-                <span class="sec-num">03</span>
+                <span class="sec-num">05</span>
                 <h2 class="sec-title">Discipline</h2>
                 <p class="sec-kicker">Shorin-Ryu Seibukan Karate · Abu Dhabi</p>
             </header>
@@ -266,24 +384,12 @@
     <section class="section" id="mind">
         <div class="wrap">
             <header class="sec-head reveal">
-                <span class="sec-num">04</span>
+                <span class="sec-num">06</span>
                 <h2 class="sec-title">Mind</h2>
-                <p class="sec-kicker">Three hobbies that train an engineer’s mind</p>
+                <p class="sec-kicker">Two hobbies that train an engineer’s mind</p>
             </header>
 
             <div class="mind-grid">
-                <article class="mind-card reveal">
-                    <p class="tag">Strategy</p>
-                    <h3>Chess</h3>
-                    <p class="metric">
-                        <span class="metric-v" data-config="chessRating" data-fallback="Rated">Rated</span>
-                        <span class="metric-u">on Chess.com</span>
-                    </p>
-                    <p>Every move is a trade-off with consequences several turns later. Thousands of games have
-                       taught me to calculate ahead and weigh options before committing to one.</p>
-                    <p class="transfer"><span>Transfers to</span> Design trade-offs, thinking several steps ahead</p>
-                    <a class="mini-link" data-config="chessProfile" href="#" target="_blank" rel="noopener">View profile ↗</a>
-                </article>
 
                 <article class="mind-card reveal">
                     <p class="tag">Algorithms</p>
@@ -320,7 +426,7 @@
     <section class="section contact" id="contact">
         <div class="wrap">
             <header class="sec-head reveal">
-                <span class="sec-num">05</span>
+                <span class="sec-num">07</span>
                 <h2 class="sec-title">Contact</h2>
             </header>
             <div class="contact-grid reveal">
@@ -336,9 +442,9 @@
                         </a>
                     </li>
                     <li>
-                        <a href="https://github.com/yoyonote123" target="_blank" rel="noopener">
+                        <a href="https://github.com/Yoyonite123" target="_blank" rel="noopener">
                             <span class="c-k">GitHub</span>
-                            <span class="c-v">yoyonote123</span>
+                            <span class="c-v">Yoyonite123</span>
                             <span class="c-a" aria-hidden="true">↗</span>
                         </a>
                     </li>
